@@ -12,14 +12,6 @@ The website is built using **HTML5**, **CSS3**, and **Bootstrap 5**, making it f
 
 ---
 
-## 📸 Screenshots
-
-| Home Page | About Us | Services | Contact |
-| :---: | :---: | :---: | :---: |
-| *[Insert Home Screenshot]* | *[Insert About Screenshot]* | *[Insert Services Screenshot]* | *[Insert Contact Screenshot]* |
-
----
-
 ## 🚀 Features
 
 - **📱 Fully Responsive:** Designed with Bootstrap 5, the layout adapts perfectly to all screen sizes (mobile, tablet, desktop).
